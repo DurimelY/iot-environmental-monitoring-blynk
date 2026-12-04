@@ -1,0 +1,15 @@
+date,metric,value,unit
+2026-10-12,rest_DHT11_temperature_mean,22.37,C
+2026-10-12,rest_DHT11_temperature_sd,0.05,C
+2026-10-12,rest_DHT11_humidity_mean,61,percent
+2026-10-13,thermistor_response_lead_vs_DHT11,13,s
+2026-10-13,thermistor_correlation_with_DHT11,0.77,unitless
+2026-11-02,rest_DHT11_minus_DS18B20_mean,1.58,C
+2026-11-07,initial_DHT11_minus_DS18B20_mean,0.07,C
+2026-11-07,initial_DHT11_minus_DS18B20_sd,0.06,C
+2026-11-07,equilibrium_DHT11_minus_DS18B20_mean,0.15,C
+2026-11-07,equilibrium_DHT11_minus_DS18B20_sd,0.03,C
+2026-11-07,DS18B20_response_lead_vs_DHT11,16,s
+2026-11-07,DHT11_DS18B20_correlation,0.96,unitless
+2026-11-07,Blynk_accepted_requests,10,count
+2026-11-07,Blynk_attempted_requests,10,count

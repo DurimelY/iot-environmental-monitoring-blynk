@@ -1,0 +1,2 @@
+# Original Arduino firmware — pending
+The report describes a DHT11 on D2, DS18B20 on D3, and KY-028 analog output on A0 in its thermistor experiment. The final 7 November setup uses DHT11 and DS18B20. Acquisition uses millis-based timing, serial 9600 baud, and invalid-reading checks. Do not copy generic course sketches and label them as the team's final firmware. Add the actual Arduino sketches (including test_DS18B20.ino) when available and approved for sharing.

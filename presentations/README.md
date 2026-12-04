@@ -1,0 +1,2 @@
+# Presentation and report
+Group 1 report (10 pages), presentation (13 slides), and oral notes (24 pages) were supplied separately. The public-ready package contains only original summaries of the documents. Obtain the team's approval and check screenshots, device IDs, personal details and tokens before uploading originals. The presentation includes the sensor comparison, wiring, acquisition protocol, results and Blynk test.

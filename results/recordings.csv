@@ -1,0 +1,6 @@
+date,recording,sensors,observations,nominal_period_seconds
+2026-10-12,stable,DHT11,296,2
+2026-10-12,hand perturbation,DHT11,325,2
+2026-10-13,thermistor comparison,DHT11 + KY-028,359,2
+2026-11-02,first DS18B20 trial,DHT11 + DS18B20,349,5
+2026-11-07,side-by-side comparison,DHT11 + DS18B20,748,2
